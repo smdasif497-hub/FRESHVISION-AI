@@ -1,0 +1,130 @@
+[
+  {
+    "id": "16e4989ddf",
+    "timestamp": "2026-12-17 14:21:55",
+    "filename": "Screenshot 2026-12-17 123602.png",
+    "produce_label": "Unspecified Produce",
+    "category": "Spoiled",
+    "demo_score": 31,
+    "is_demo": true,
+    "mode_label": "DEMO HEURISTIC (Color-Based Placeholder \u2014 Not AI)",
+    "metrics": {
+      "avg_brightness_pct": 44.0,
+      "vivid_color_pct": 19.0,
+      "dark_dull_pct": 42.3
+    },
+    "thumbnail_path": "data\\thumbnails\\16e4989ddf.png"
+  },
+  {
+    "id": "23da928da3",
+    "timestamp": "2026-12-17 14:20:44",
+    "filename": "Screenshot 2026-12-17 123859.png",
+    "produce_label": "Unspecified Produce",
+    "category": "Moderately Fresh",
+    "demo_score": 67,
+    "is_demo": true,
+    "mode_label": "DEMO HEURISTIC (Color-Based Placeholder \u2014 Not AI)",
+    "metrics": {
+      "avg_brightness_pct": 77.4,
+      "vivid_color_pct": 20.6,
+      "dark_dull_pct": 6.9
+    },
+    "thumbnail_path": "data\\thumbnails\\23da928da3.png"
+  },
+  {
+    "id": "c3a5856918",
+    "timestamp": "2026-12-17 12:44:12",
+    "filename": "Screenshot 2026-12-17 124345.png",
+    "produce_label": "Unspecified Produce",
+    "category": "Moderately Fresh",
+    "demo_score": 52,
+    "is_demo": true,
+    "mode_label": "DEMO HEURISTIC (Color-Based Placeholder \u2014 Not AI)",
+    "metrics": {
+      "avg_brightness_pct": 46.4,
+      "vivid_color_pct": 33.5,
+      "dark_dull_pct": 27.9
+    },
+    "thumbnail_path": "data\\thumbnails\\c3a5856918.png"
+  },
+  {
+    "id": "a18d0e00d0",
+    "timestamp": "2026-12-17 12:44:12",
+    "filename": "Screenshot 2026-12-17 124345.png",
+    "produce_label": "Unspecified Produce",
+    "category": "Moderately Fresh",
+    "demo_score": 52,
+    "is_demo": true,
+    "mode_label": "DEMO HEURISTIC (Color-Based Placeholder \u2014 Not AI)",
+    "metrics": {
+      "avg_brightness_pct": 46.4,
+      "vivid_color_pct": 33.5,
+      "dark_dull_pct": 27.9
+    },
+    "thumbnail_path": "data\\thumbnails\\a18d0e00d0.png"
+  },
+  {
+    "id": "5c6ce5f52c",
+    "timestamp": "2026-12-17 12:44:10",
+    "filename": "Screenshot 2026-12-17 124345.png",
+    "produce_label": "Unspecified Produce",
+    "category": "Moderately Fresh",
+    "demo_score": 52,
+    "is_demo": true,
+    "mode_label": "DEMO HEURISTIC (Color-Based Placeholder \u2014 Not AI)",
+    "metrics": {
+      "avg_brightness_pct": 46.4,
+      "vivid_color_pct": 33.5,
+      "dark_dull_pct": 27.9
+    },
+    "thumbnail_path": "data\\thumbnails\\5c6ce5f52c.png"
+  },
+  {
+    "id": "b90e3828e4",
+    "timestamp": "2026-12-17 12:44:00",
+    "filename": "Screenshot 2026-12-17 124345.png",
+    "produce_label": "Unspecified Produce",
+    "category": "Moderately Fresh",
+    "demo_score": 52,
+    "is_demo": true,
+    "mode_label": "DEMO HEURISTIC (Color-Based Placeholder \u2014 Not AI)",
+    "metrics": {
+      "avg_brightness_pct": 46.4,
+      "vivid_color_pct": 33.5,
+      "dark_dull_pct": 27.9
+    },
+    "thumbnail_path": "data\\thumbnails\\b90e3828e4.png"
+  },
+  {
+    "id": "e8f676a783",
+    "timestamp": "2026-12-17 12:39:25",
+    "filename": "Screenshot 2026-12-17 123859.png",
+    "produce_label": "Unspecified Produce",
+    "category": "Moderately Fresh",
+    "demo_score": 67,
+    "is_demo": true,
+    "mode_label": "DEMO HEURISTIC (Color-Based Placeholder \u2014 Not AI)",
+    "metrics": {
+      "avg_brightness_pct": 77.4,
+      "vivid_color_pct": 20.6,
+      "dark_dull_pct": 6.9
+    },
+    "thumbnail_path": "data\\thumbnails\\e8f676a783.png"
+  },
+  {
+    "id": "f6e689f32f",
+    "timestamp": "2026-12-17 12:36:26",
+    "filename": "Screenshot 2026-12-17 123602.png",
+    "produce_label": "Unspecified Produce",
+    "category": "Spoiled",
+    "demo_score": 31,
+    "is_demo": true,
+    "mode_label": "DEMO HEURISTIC (Color-Based Placeholder \u2014 Not AI)",
+    "metrics": {
+      "avg_brightness_pct": 44.0,
+      "vivid_color_pct": 19.0,
+      "dark_dull_pct": 42.3
+    },
+    "thumbnail_path": "data\\thumbnails\\f6e689f32f.png"
+  }
+]
